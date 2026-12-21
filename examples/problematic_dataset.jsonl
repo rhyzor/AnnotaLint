@@ -1,0 +1,5 @@
+{"text":"I am happy with this purchase.","label":"positive"}
+{"text":"I am happy with this purchase.","label":"satisfied_customer"}
+{"text":"The product stopped working and nobody helped.","label":"negative"}
+{"text":"I need help with my invoice.","label":"billing_question"}
+{"text":"   ","label":"positive"}

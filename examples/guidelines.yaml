@@ -1,0 +1,33 @@
+version: 1
+name: Customer support intents
+task: single-label classification
+labels:
+  - name: billing
+    description: Questions about invoices, charges, payments, and refunds.
+    examples:
+      - "Why was I charged twice?"
+      - "I need a copy of my invoice."
+      - "Please refund my last payment."
+  - name: technical
+    description: Problems using the product, including errors, crashes, and bugs.
+    examples:
+      - "The app crashes when I open settings."
+      - "I receive an error when I upload a file."
+  - name: account_access
+    description: Problems signing in or accessing an existing account.
+    examples:
+      - "I cannot reset my password."
+      - "My account is locked."
+  - name: general_question
+    description: General questions about product features, plans, or usage.
+    examples:
+      - "Does the basic plan include team access?"
+guidelines:
+  - id: refund-is-billing
+    text: Refund requests belong to billing unless the issue is only about account access.
+    applies_to: [billing]
+    excludes: [technical]
+  - id: account-access-boundary
+    text: Use account_access for sign-in and password problems, not general product questions.
+    applies_to: [account_access]
+    excludes: [general_question]

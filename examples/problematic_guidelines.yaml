@@ -1,0 +1,23 @@
+version: 1
+name: Example with annotation guideline problems
+task: single-label classification
+labels:
+  - name: positive
+    description: A customer message expressing satisfaction with the product, service, or purchase.
+    examples:
+      - "The product works perfectly and I am happy."
+      - "I am happy with this purchase."
+  - name: satisfied_customer
+    description: A message showing satisfaction with the product, service, or purchase.
+    examples:
+      - "I am happy with this purchase."
+      - "The support team was helpful."
+  - name: negative
+    description: A customer message expressing frustration, dissatisfaction, or a complaint.
+    examples:
+      - "The product stopped working and nobody helped."
+guidelines:
+  - id: inconsistent-scope
+    text: This rule has deliberately conflicting label scope metadata.
+    applies_to: [positive, missing_label]
+    excludes: [positive]

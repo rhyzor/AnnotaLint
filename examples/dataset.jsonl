@@ -1,0 +1,5 @@
+{"text":"Why was I charged twice?","label":"billing"}
+{"text":"The app crashes when I open settings.","label":"technical"}
+{"text":"I cannot reset my password.","label":"account_access"}
+{"text":"Does the basic plan include team access?","label":"general_question"}
+{"text":"Please refund my last payment.","label":"billing"}
